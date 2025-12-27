@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Single Source of Truth:** Does the plan ensure all chatbot knowledge originates from the Docusaurus book content without exception?
+- [ ] **Clear Documentation:** Does the plan include tasks for creating/updating developer-focused documentation for setup, architecture, and deployment?
+- [ ] **Automation:** Does the plan leverage automation for content processing and deployment where possible?
+- [ ] **Public Deployment:** Does the plan account for public deployment on GitHub Pages and a public source repository?
+- [ ] **Reproducibility:** Does the plan ensure all dependencies, configurations, and setup steps are explicitly defined to allow for a fully reproducible environment?
+- [ ] **Tech Stack Adherence:** Does the proposed architecture adhere to the specified technology stack (Docusaurus, FastAPI, Neon, Qdrant)?
 
 ## Project Structure
 

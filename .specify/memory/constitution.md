@@ -1,55 +1,69 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+---
+Sync Impact Report
+---
+Version change: 0.0.0 -> 1.0.0
+Modified principles:
+- Principle 1: New - Single Source of Truth
+- Principle 2: New - Clear Technical Documentation
+- Principle 3: New - Automation-First Workflow
+- Principle 4: New - Public-First Deployment
+- Principle 5: New - Constrained and Focused Chatbot
+- Principle 6: New - Reproducible Setup
+Added sections:
+- Technology Stack and Constraints
+- Success Criteria
+Removed sections: None
+Templates requiring updates:
+- ✅ .specify/templates/plan-template.md
+- ✅ .specify/templates/spec-template.md
+- ✅ .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+# AI-authored technical book + embedded RAG chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Single Source of Truth
+The canonical book content is the single, authoritative source for all derived outputs, including the RAG chatbot's knowledge base. All data flows from the book.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clear Technical Documentation
+All content must be written for a technical developer audience. Documentation must be clear, concise, and actionable, covering setup, architecture, and deployment procedures.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Automation-First Workflow
+The content creation and deployment workflow must be maximally automated using Spec-Kit Plus and AI tooling. Manual steps should be documented and minimized.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Public-First Deployment
+The primary output, the Docusaurus book, is always deployed publicly to GitHub Pages. The repository and its outputs are open to the public by default.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Constrained and Focused Chatbot
+The chatbot's functionality is strictly limited to answering questions based on the book's content. It must support queries against the full book as well as user-selected text snippets.
 
-### [PRINCIPLE_6_NAME]
+### VI. Reproducible Setup
+The entire project, including the local development environment and production deployment, must be fully reproducible from the documentation. All dependencies and configurations must be explicitly defined.
 
+## Technology Stack and Constraints
 
-[PRINCIPLE__DESCRIPTION]
+The project must adhere to the following technology stack:
+- **Frontend/Book:** Docusaurus
+- **Deployment:** GitHub Pages
+- **Backend API:** FastAPI
+- **Database:** Neon Postgres (Free Tier)
+- **Vector Store:** Qdrant Cloud (Free Tier)
+- **Chat Interface:** OpenAI ChatKit
+- **Repository:** Public GitHub repository
+- **Content:** All documentation must include code examples and diagrams where appropriate.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Success Criteria
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The project is considered successful when the following criteria are met:
+- A live, deployed Docusaurus book and a functional, embedded RAG chatbot are publicly accessible.
+- The chatbot provides responses with ≥95% accuracy, based on the book's content.
+- A new developer can successfully set up the development environment and deploy the project using only the provided documentation.
+- The user experience is polished, with clean navigation and intuitive interfaces for both the book and the chatbot.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution supersedes all other practices and guidelines. Amendments require a documented proposal, review, and an explicit migration plan for any affected components. All development activities, code reviews, and architectural decisions must verify compliance with these principles.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-27 | **Last Amended**: 2025-12-27
