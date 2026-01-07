@@ -72,7 +72,27 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
     colorMode: {
+      defaultMode: 'light',
+      disableSwitch: false,
       respectPrefersColorScheme: true,
+      // Define custom colors directly here or use CSS variables
+      // For now, setting themeConfig to point to customCss variables.
+      // Actual colors will be defined in custom.css using CSS variables
+    },
+    // Custom theme configuration for colors, will be used in custom.css as variables
+    customCssVariables: {
+      '--ifm-color-primary': '#2e8555',
+      '--ifm-color-primary-dark': '#29784c',
+      '--ifm-color-primary-darker': '#277148',
+      '--ifm-color-primary-darkest': '#205d3b',
+      '--ifm-color-primary-light': '#389a64',
+      '--ifm-color-primary-lighter': '#42a970',
+      '--ifm-color-primary-lightest': '#51c07f',
+      '--ifm-color-secondary': '#007bff',
+      '--ifm-background-color': '#ffffff',
+      '--ifm-text-color': '#24292e',
+      '--ifm-background-color-dark': '#22272e',
+      '--ifm-text-color-dark': '#adbac7',
     },
     navbar: {
       title: 'My Site',
